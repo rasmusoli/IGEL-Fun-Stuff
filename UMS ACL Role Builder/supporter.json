@@ -1,0 +1,88 @@
+{
+  "roles": [
+    {
+      "name": "LoB_Standard",
+      "devices": {
+        "rights": {
+          "Browse": "Allow",
+          "Read": "Allow",
+          "Move": "Not Set",
+          "Edit Configuration": "Allow",
+          "Write": "Not Set",
+          "Edit System Information": "Allow",
+          "Access Control": "Not Set",
+          "Remote Access": "Allow",
+          "Send Message": "Allow"
+        },
+        "categories": {
+          "Dual Boot Control": {
+            "Start Emergency-Mode": "Not Set",
+            "Stop Emergency-Mode": "Not Set"
+          },
+          "Assign": {
+            "Assign Profile": "Allow",
+            "Assign Priority Profile": "Not Set",
+            "Assign Persona Profile": "Not Set",
+            "Assign File": "Not Set",
+            "Assign base system / firmware update": "Allow",
+            "Assign CIC": "Not Set",
+            "Assign template value / value group": "Not Set"
+          },
+          "Power Control": {
+            "Reboot": "Allow",
+            "Suspend": "Allow",
+            "Shutdown": "Allow",
+            "Wake up": "Allow"
+          },
+          "Firmware Control": {
+            "Update": "Allow",
+            "Reset": "Allow",
+            "Flashplayer": "Allow",
+            "Filetransfer": "Allow",
+            "Generic Command": "Allow"
+          },
+          "Settings Control": {
+            "UMS -> Device": "Allow",
+            "Device -> UMS": "Not Set"
+          }
+        }
+      },
+      "profiles": {
+        "rights": {
+          "Browse": "Deny",
+          "Read": "Allow",
+          "Move": "Not Set",
+          "Write": "Not Set",
+          "Access Control": "Not Set"
+        },
+        "categories": {
+          "Assign": {
+            "Assign Persona Profile": "Not Set",
+            "Assign file": "Not Set",
+            "Assign device": "Not Set",
+            "Assign shared workplace user": "Not Set"
+          }
+        }
+      }
+    },
+    {
+      "name": "LoB_Extended",
+      "profiles": {
+        "rights": {
+          "Browse": "Allow",
+          "Read": "Allow",
+          "Write": "Allow",
+          "Access Control": "Not Set"
+        },
+        "categories": {
+          "Assign": {
+            "Assign Persona Profile": "Not Set",
+            "Assign file": "Not Set",
+            "Assign device": "Allow",
+            "Assign shared workplace user": "Not Set"
+          }
+        }
+      }
+    }
+  ]
+}
