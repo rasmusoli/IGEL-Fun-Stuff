@@ -1,5 +1,12 @@
 # IGEL Log Parser changelog
 
+## [1.0.3](https://github.com/rasmusoli/IGEL-Fun-Stuff/releases/tag/igel-log-parser-v1.0.3) (2026-12-02)
+
+### New in this version
+
+- **USB decision history:** An earlier DENY no longer appears as the latest decision when a potentially later action at the same port has unresolved device identity. When the evidence supports a latest device-level decision, the report shows its action, rule, time and original log. Earlier decisions and interface actions stay separate. Current authorization and the owning UMS profile remain unknown.
+- **Compare Devices PDFs:** Filtered standalone prints identify both devices, archive names and capture IDs, even when a value is missing on one side. An empty captured value stays distinct from a missing observation.
+
 ## [1.0.2](https://github.com/rasmusoli/IGEL-Fun-Stuff/releases/tag/igel-log-parser-v1.0.2) (2026-11-26)
 
 - **Compare devices now groups settings in UMS, too.** Select two devices from one combined support ZIP and expand setting paths such as **CWA → Module → VirtualDriver** or **Devices → Hotplug**. Search covers all retained observations, and large groups page independently.
