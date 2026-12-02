@@ -1,5 +1,16 @@
 # IGEL Log Parser changelog
 
+## [1.0.4](https://github.com/rasmusoli/IGEL-Fun-Stuff/releases/tag/igel-log-parser-v1.0.4) (2026-12-02)
+
+### New in this version
+
+- **Report search** finds findings, timeline entries and retained records across the report. Narrow by device or archive, and use quoted phrases or unordered terms.
+- **Exact evidence links** show the archive, nested file path and recorded line or record position.
+- **Ignore noisy types** with undo and restore. Full JSON and CSV keep their report data.
+- **Editable symptom filters** show counts for the current search scope. Preferences stay in the browser.
+
+Thanks to BB (TeamBarryBrowne) for contributing these features.
+
 ## [1.0.3](https://github.com/rasmusoli/IGEL-Fun-Stuff/releases/tag/igel-log-parser-v1.0.3) (2026-12-02)
 
 ### New in this version

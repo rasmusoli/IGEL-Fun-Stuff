@@ -6,7 +6,11 @@ For UMS deployment, use the [UMS ZIP](https://github.com/rasmusoli/IGEL-Fun-Stuf
 
 ## New in this version
 
-- **USB decision history:** An earlier DENY no longer appears as the latest decision when a potentially later action at the same port has unresolved device identity. When the evidence supports a latest device-level decision, the report shows its action, rule, time and original log. Earlier decisions and interface actions stay separate. Current authorization and the owning UMS profile remain unknown.
-- **Compare Devices PDFs:** Filtered standalone prints identify both devices, archive names and capture IDs, even when a value is missing on one side. An empty captured value stays distinct from a missing observation.
+- **Report search** finds findings, timeline entries and retained records across the report. Narrow by device or archive, and use quoted phrases or unordered terms.
+- **Exact evidence links** show the archive, nested file path and recorded line or record position.
+- **Ignore noisy types** with undo and restore. Full JSON and CSV keep their report data.
+- **Editable symptom filters** show counts for the current search scope. Preferences stay in the browser.
+
+Thanks to BB (TeamBarryBrowne) for contributing these features.
 
 [Changelog](CHANGELOG.md)

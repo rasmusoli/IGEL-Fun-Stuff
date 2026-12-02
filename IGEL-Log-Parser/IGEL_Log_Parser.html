@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="light">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' blob:; worker-src blob:; child-src blob:; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
-  <meta name="igel-parser-version" content="1.0.3">
+  <meta name="igel-parser-version" content="1.0.4">
   <title>IGEL Log Parser · Offline review</title>
   <style id="review-style">:root{--ink:#172d3c;--muted:#5c6d77;--line:#dce3e6;--bg:#f5f7f8;--paper:#fff;--accent:#176b65;--soft:#edf5f3;--navy:#142e40;--red:#a33638;--focus:#237fbb;font-family:"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.55;color-scheme:light}
 *{box-sizing:border-box}body{margin:0}button,input,select,summary{font:inherit}button,summary{touch-action:manipulation}button{cursor:pointer;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:8px 14px;line-height:1.4;min-height:44px}button:hover{background:#eff3f5;border-color:#b5c5cc}button:disabled{opacity:.45;cursor:default}button.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}button.primary:hover{background:#105b56}button.link{background:none;border:0;color:var(--accent);padding:4px 0;text-align:left}a{color:var(--accent)}:focus-visible{outline:3px solid var(--focus);outline-offset:3px}[hidden]{display:none!important}h1,h2,h3,h4,p{margin:0}h1{font-size:32px;line-height:1.2;letter-spacing:-.8px;font-weight:600}h2{font-size:22px;letter-spacing:-.35px;font-weight:600;line-height:1.3}h3{font-size:16px;font-weight:600}h4{font-size:14px;font-weight:600}p+p{margin-top:10px}small,.small{font-size:14px}.muted{color:var(--muted)}.eyebrow{font-size:14px;font-weight:650;text-transform:uppercase;letter-spacing:1.7px;color:var(--accent)}.app-header{min-height:78px;padding:16px max(24px,calc((100vw - 1240px)/2));display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid var(--line);gap:20px}.brand{display:flex;align-items:center;gap:16px;font-size:18px;font-weight:600;white-space:nowrap}.brand-mark{font-weight:800;letter-spacing:-.5px;font-size:18px;background:var(--navy);color:#fff;border-radius:5px;padding:5px 9px}.header-actions,#result-actions{display:flex;align-items:center;gap:12px}.local-label{font-size:14px;letter-spacing:.3px;color:var(--muted);white-space:nowrap}.local-label::before{content:"";display:inline-block;width:6px;height:6px;background:var(--accent);border-radius:50%;margin-right:7px}main{max-width:1240px;margin:0 auto;padding:0 24px 56px}.intake{max-width:760px;margin:64px auto}.intake-heading{margin-bottom:28px}.intake-heading h1{margin:9px 0 10px}.intake-heading p{color:var(--muted);font-size:17px}.drop{border:1px dashed #9eb4bd;border-radius:10px;background:var(--paper);text-align:center;padding:42px 24px}.drop svg{color:var(--accent);margin-bottom:12px}.drop h2{font-size:21px}.drop p{color:var(--muted);margin:7px 0 20px}.drop.drag{background:var(--soft);border-color:var(--accent)}.intake-bottom{display:flex;justify-content:space-between;gap:12px;margin-top:12px;font-size:14px;flex-wrap:wrap}.incident-options{margin:28px 0 20px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0}.incident-options summary .muted{font-size:14px;margin-left:8px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0 10px}.form-grid label{font-size:14px}.wide{grid-column:1/-1}input,select{padding:9px 11px;border:1px solid #bbc9cf;border-radius:5px;background:#fff;color:var(--ink);min-height:44px;max-width:100%;min-width:0}input[type=search]{width:100%}label input{display:block;width:100%;margin-top:5px}.intake-actions{display:flex;gap:9px}.queue:empty{display:none}.queue{margin-top:18px}.file-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:14px;border-bottom:1px solid var(--line);padding:9px 0}.file-row strong{font-weight:500;overflow-wrap:anywhere}.file-row span{font-size:14px;color:var(--muted)}.file-row button{border:0;color:var(--muted);font-size:14px}#progress{margin-top:24px}.progress-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:14px;overflow-wrap:anywhere}progress{width:100%;height:5px;accent-color:var(--accent)}.notice{border:1px solid #e3d3af;background:#fff9ec;border-radius:6px;padding:12px 16px;color:#76531c;margin:20px 0;display:flex;gap:12px;align-items:center;justify-content:space-between}.notice button{background:transparent;border-color:#ddc99e;color:inherit;white-space:nowrap}.notice.error{color:var(--red);background:#fff3f1;border-color:#e9cdca}.report-heading{display:flex;justify-content:space-between;align-items:center;gap:20px;margin:34px 0 26px}.report-heading p{margin-top:7px;color:var(--muted);font-size:14px}.report-heading select{max-width:310px}.nav{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line);gap:4px 20px;margin:0 0 30px}.nav button{border:0;border-radius:0;background:transparent;color:var(--muted);padding:12px 2px;border-bottom:3px solid transparent;margin-bottom:-1px;font-size:14px;white-space:nowrap}.nav button[aria-current=page]{border-bottom-color:var(--accent);color:var(--ink);font-weight:650}.nav button:hover{color:var(--accent)}.overview-grid{display:grid;grid-template-columns:minmax(0,1fr) 355px;gap:24px;align-items:start}.panel{background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}.panel-head{padding:20px 22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px}.panel-head h2{font-size:17px}.panel-body{padding:20px 22px}.lead{padding:28px 28px 24px;background:#fff;border:1px solid var(--line);border-radius:8px;margin-bottom:24px}.lead h2{margin:9px 0;font-size:28px}.lead p{color:var(--muted);max-width:650px}.lead .link{margin-top:14px}.finding-row{display:grid;grid-template-columns:68px minmax(0,1fr);gap:14px;align-items:start;width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;text-align:left;background:#fff;padding:18px;min-height:80px}.finding-row:last-child{border-bottom:0}.finding-row:hover{background:#f5f9f8}.finding-row strong{font-size:14px;display:block;font-weight:600}.finding-row .row-sub{font-size:14px;color:var(--muted);display:block;margin-top:5px;overflow-wrap:anywhere}.badge{display:inline-block;border-radius:4px;padding:3px 7px;background:#eff2f4;color:#51616c;font-size:14px;font-weight:650;line-height:1.4;white-space:nowrap;vertical-align:middle}.badge.high,.badge.critical{background:#f9e9e7;color:#963c36}.badge.medium{background:#fcf2da;color:#896020}.badge.low{background:#eef3f7;color:#4f687b}.badge.informational{background:#f0f2f3;color:#5d6e78}.badge.confirmed{background:#e7f2ee;color:#29665a}.empty{padding:32px 24px;color:var(--muted);font-size:14px}.empty strong{display:block;color:var(--ink);margin-bottom:6px;font-size:16px;font-weight:600}.device-mini+.device-mini{border-top:1px solid var(--line);margin-top:18px;padding-top:18px}.device-mini strong{display:block;font-size:14px;overflow-wrap:anywhere}.device-mini p{font-size:14px;color:var(--muted);margin-top:4px}.device-mini button{font-size:14px;margin-top:6px}.toolbar{display:flex;gap:12px;align-items:center;margin-bottom:16px;flex-wrap:wrap}.toolbar .search{flex:1;min-width:220px}.toolbar label{font-size:14px;color:var(--muted)}.toolbar select{min-width:145px}.segmented{display:flex;gap:4px;background:#eaf0f2;border-radius:7px;padding:4px;width:fit-content;margin-bottom:22px;max-width:100%;flex-wrap:wrap}.segmented button{border:0;background:transparent;font-size:14px;min-height:34px;padding:6px 13px}.segmented button[aria-pressed=true]{background:#fff;box-shadow:0 1px 3px #16364b15;color:var(--accent);font-weight:600}.results-meta{font-size:14px;color:var(--muted);margin-bottom:12px}.pager{display:flex;align-items:center;justify-content:space-between;margin:16px 0;font-size:14px;gap:12px}.pager div{display:flex;gap:8px}.table-scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px;text-align:left}th{font-size:14px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);font-weight:600;background:#f7f9fa;padding:12px 16px;border-bottom:1px solid var(--line)}td{padding:13px 16px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}tr:last-child td{border-bottom:0}td .link{font-size:14px;min-height:0}td.key{font-family:Consolas,"Cascadia Code",monospace;font-size:14px;word-break:break-word;min-width:230px;max-width:400px}td.value{max-width:260px;white-space:pre-wrap;overflow-wrap:anywhere}.settings-table{table-layout:fixed;min-width:650px}.settings-table th:nth-child(1){width:40%}.settings-table th:nth-child(2){width:25%}.settings-table th:nth-child(3){width:35%}.section-note{color:var(--muted);font-size:14px;margin:10px 0 20px}.detail-section{margin-bottom:24px}.detail-section>h3{margin-bottom:10px}.disclosure{border:1px solid var(--line);border-radius:7px;margin:12px 0;background:#fff}.disclosure>summary{padding:15px 18px;font-weight:550;font-size:14px}.disclosure>div{padding:0 18px 18px}.disclosure .disclosure{border-radius:4px}.disclosure .disclosure>summary{padding:10px 12px;font-size:14px}summary{cursor:pointer;overflow-wrap:anywhere}.facts{margin:0;display:grid;grid-template-columns:145px minmax(0,1fr);gap:12px 20px;font-size:14px}.facts dt{color:var(--muted)}.facts dd{margin:0;overflow-wrap:anywhere}.evidence{background:#f5f7f8;border:1px solid var(--line);border-radius:5px;margin:12px 0;overflow:hidden}.evidence .source-label{font:14px/1.5 "Segoe UI",sans-serif;padding:10px 12px;border-bottom:1px solid var(--line);overflow-wrap:anywhere;color:var(--muted)}.evidence pre{margin:0;padding:13px;font:14px/1.7 Consolas,"Cascadia Code",monospace;white-space:pre-wrap;overflow-wrap:anywhere;max-height:320px;overflow:auto}.evidence .source-label strong{color:var(--ink);font-weight:600}.source-results>details>summary{font-size:14px}.warning-list{margin:0;padding-left:20px;font-size:14px}.warning-list li+li{margin-top:14px}.warning-list small{display:block;color:var(--muted);overflow-wrap:anywhere}.export-menu{position:relative}.export-menu>summary{list-style:none;cursor:pointer;padding:8px 14px;border:1px solid var(--line);border-radius:6px;min-height:44px;font-size:14px}.export-menu>summary::-webkit-details-marker{display:none}.export-menu>div{position:absolute;right:0;top:48px;min-width:210px;padding:6px;background:#fff;border:1px solid var(--line);border-radius:7px;box-shadow:0 8px 30px #152d3c15;z-index:20}.export-menu button{display:block;width:100%;text-align:left;border:0;font-size:14px}.review-dialog{border:1px solid var(--line);border-radius:10px;width:min(860px,calc(100% - 32px));max-height:calc(100% - 56px);padding:0;color:var(--ink);box-shadow:0 24px 80px #0f263e30}.review-dialog::backdrop{background:#132a3a65}.dialog-header{position:sticky;top:0;background:#fff;padding:24px 28px;border-bottom:1px solid var(--line);display:flex;gap:20px;justify-content:space-between;align-items:start;z-index:2}.dialog-header h2{font-size:22px;margin-top:8px}.dialog-header button{flex-shrink:0}.dialog-body{padding:24px 28px}.dialog-body p{font-size:14px}.dialog-body .assessment{font-size:15px;line-height:1.7}.dialog-body .facts{margin:20px 0}.dialog-body ul{padding-left:20px;font-size:14px}.dialog-body li+li{margin-top:7px}.dialog-body code{overflow-wrap:anywhere;white-space:pre-wrap}.technical-text{white-space:pre-wrap;font:14px/1.6 Consolas,monospace;overflow-wrap:anywhere}.timeline-table td:first-child{min-width:165px;color:var(--muted);font-size:14px}.timeline-table .link{font-weight:550}.review-footer{margin-top:32px;padding-top:15px;border-top:1px solid var(--line);font-size:14px;color:var(--muted);display:flex;gap:20px;justify-content:space-between}.source-path{overflow-wrap:anywhere;font-size:14px;color:var(--muted)}
@@ -64,13 +64,29 @@
 
 .device-comparison-print-scope{display:none}
 @media print{.comparison-device-pair{display:none!important}.device-comparison-print-scope{display:block;break-inside:avoid;overflow-wrap:anywhere}}
+
+.report-search-dialog{width:min(780px,calc(100% - 32px));max-height:calc(100% - 48px);padding:20px;border:1px solid #c5d0d5;border-radius:8px;color:#172d3c;background:#fff}
+.report-search-dialog::backdrop{background:#152d3c65}
+.report-search-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.report-search-head h2{flex:1}
+.report-search-dialog label{display:block;margin:10px 0}
+.report-search-dialog input,.report-search-dialog select{display:block;width:100%;margin-top:4px;padding:8px}
+.report-search-list{padding-left:22px}
+.report-search-list li{margin:8px 0;padding:10px 0;border-bottom:1px solid #dce3e6;overflow-wrap:anywhere}
+.report-search-dialog pre{white-space:pre-wrap;overflow-wrap:anywhere}
+@media print{.report-search-dialog{display:none!important}}
+
+.report-search-symptoms,.report-search-ignored{margin:12px 0;padding:10px;border:1px solid #dce3e6;border-radius:6px}
+.report-search-symptoms button,.report-search-ignored button{margin:3px}
+.report-search-symptoms button[aria-pressed=true]{background:#e5f1ee;color:#153f38;border-color:#487b71}
+.report-search-symptoms textarea{display:block;width:100%;margin-top:4px;padding:8px}
 </style>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="app-header">
     <div class="brand"><span class="brand-mark">IGEL</span><span>Log review</span></div>
-    <div class="header-actions"><span class="version-label">Version 1.0.3</span><span class="local-label">Local &amp; offline</span><div id="result-actions" hidden>
+    <div class="header-actions"><span class="version-label">Version 1.0.4</span><span class="local-label">Local &amp; offline</span><div id="result-actions" hidden>
       <button id="new-analysis">New analysis</button>
       <details class="export-menu"><summary>Export <span aria-hidden="true">↓</span></summary><div>
         <button data-export="html">HTML report</button><button data-export="json">Full data · JSON</button>
@@ -192,7 +208,7 @@ self.onmessage = async ({ data }) => {
 })(typeof window !== 'undefined' ? window : globalThis);
 
 IGELParserModules.define('constants', () => Object.freeze({
-  VERSION: '1.0.3',
+  VERSION: '1.0.4',
   REPORT_SCHEMA_VERSION: '3.35',
   RULE_SET_VERSION: '2026.10.06.9',
   MAX_INPUT_FILES: 32,
@@ -15175,7 +15191,293 @@ IGELParserModules.define('legacy-engine', (requireModule) => requireModule('engi
 })(typeof window !== 'undefined' ? window : globalThis);
 })(typeof window !== 'undefined' ? window : globalThis);
 </script>
-  <script id="report-script">/* The report is independent of the parser, so saved HTML works offline. */
+  <script id="report-script">// Shared by the standalone review, UMS workspace and saved HTML.
+function createReportSearch(options) {
+  const sections = [['finding', 'Findings'], ['timeline', 'Timeline'], ['record', 'Parsed records']];
+  const PAGE_SIZE = 25;
+  const esc = value => String(value ?? '').replace(/[&<>"']/g, char =>
+    ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'})[char]);
+  const list = value => Array.isArray(value) ? value : value ? [value] : [];
+  const fold = value => String(value ?? '').toLowerCase().replace(/\blicen[cs](?:e[sd]?|ing)\b/g, 'license');
+  const terms = value => [...fold(value).matchAll(/"([^"]*)"|([^\s"]+)/g)]
+    .map(match => (match[1] ?? match[2]).trim()).filter(Boolean);
+  const archives = () => [...new Set(list(options.archives()).filter(value => typeof value === 'string' && value))];
+  const index = new Map(), resultCache = new Map();
+  let dialog, timer, trigger, browsing = false, query = '', section = 'record', scope = '', page = 0, visible = [];
+
+  const sessionPreferences = createReportSearch.sessionPreferences ??= new Map();
+  function readPreference(key) {
+    if (sessionPreferences.has(key)) return sessionPreferences.get(key);
+    try { return JSON.parse(localStorage.getItem(key) || 'null'); } catch { return null; }
+  }
+  function savePreference(key,value) {
+    sessionPreferences.set(key,value);
+    try { localStorage.setItem(key,JSON.stringify(value)); } catch {}
+  }
+
+  const ignoreKey = (kind,type) => type ? JSON.stringify([kind,String(type)]) : '';
+  const storageKey = 'igel-report-search.ignored-v1';
+  const ignored = new Map();
+  let undo = null;
+  for (const entry of list(readPreference(storageKey)).slice(0,200)) {
+    if (!Array.isArray(entry) || entry.length !== 2 || !sections.some(([key]) => key === entry[0])
+      || typeof entry[1] !== 'string' || !entry[1] || entry[1].length > 160) continue;
+    ignored.set(ignoreKey(...entry), entry);
+  }
+
+  const symptomKey = 'igel-report-search.symptoms-v1';
+  const storedSymptoms = readPreference(symptomKey);
+  const defaults = [
+    {name:'Licensing', queries:['license', 'entitlement']},
+    {name:'Login', queries:['authentication', 'login']},
+    {name:'Network', queries:['network', 'dns', 'gateway']}
+  ];
+  let symptoms = (Array.isArray(storedSymptoms) ? storedSymptoms : defaults).slice(0,30)
+    .filter(item => item && typeof item.name === 'string' && Array.isArray(item.queries))
+    .map(item => ({name:item.name.slice(0,80), queries:item.queries.filter(value => typeof value === 'string').slice(0,8).map(value => value.slice(0,160))}))
+    .filter(item => item.name.trim() && item.queries.some(value => terms(value).length));
+  let activeSymptom = -1, editSymptom = -1, showCounts = false, editorOpen = false, showAll = false;
+  const activeQuery = () => symptoms[activeSymptom]?.queries || (showAll ? null : query);
+
+  function symptomPanel() {
+    const current = symptoms[editSymptom];
+    return `<section class="report-search-symptoms" aria-label="Symptom filters">
+      <strong>Symptom filters</strong>
+      <button type="button" data-report-search-symptom="-1" aria-pressed="${activeSymptom === -1}">See all</button>
+      ${symptoms.map((item,i) => `<button type="button" data-report-search-symptom="${i}" aria-pressed="${i === activeSymptom}">${esc(item.name)}${showCounts ? ' ('+results(section,item.queries).length+')' : ''}</button>`).join('')}
+      <button type="button" data-report-search-counts aria-pressed="${showCounts}">${showCounts ? 'Hide counts' : 'Show scoped counts'}</button>
+      <details data-report-search-symptom-editor${editorOpen ? ' open' : ''}><summary>Edit symptom filters</summary>
+        <p>Use one search per line. A record can match any line.</p>
+        <ul>${symptoms.map((item,i) => `<li>${esc(item.name)}
+          <button type="button" data-report-search-symptom-edit="${i}">Edit</button>
+          <button type="button" data-report-search-symptom-remove="${i}">Remove</button></li>`).join('')}</ul>
+        <form data-report-search-symptom-form>
+          <label>Name <input name="name" required maxlength="80" value="${esc(current?.name || '')}"></label>
+          <label>Search lines <textarea name="queries" required maxlength="1280" rows="3">${esc(current?.queries.join('\n') || '')}</textarea></label>
+          <button type="submit"${!current && symptoms.length >= 30 ? ' disabled' : ''}>${current ? 'Save changes' : 'Add symptom'}</button>
+          ${current ? '<button type="button" data-report-search-symptom-edit="-1">Cancel edit</button>' : ''}
+        </form>
+      </details>
+    </section>`;
+  }
+
+  function saveSymptoms() {
+    savePreference(symptomKey, symptoms);
+    resultCache.clear();
+    page = 0;
+    render();
+  }
+
+  function changeIgnored() {
+    savePreference(storageKey, [...ignored.values()]);
+    resultCache.clear();
+    options.onFilterChange?.();
+    render();
+  }
+
+  function preferences() {
+    if (!ignored.size) return '';
+    return `<section class="report-search-ignored" aria-label="Ignored types">
+      <strong>${ignored.size} ignored type${ignored.size === 1 ? '' : 's'}</strong>
+      <p>Ignored types are hidden in review views. Exports retain the original data.</p>
+      ${undo && ignored.has(undo) ? '<button type="button" data-report-search-undo>Undo last ignore</button>' : ''}
+      <button type="button" data-report-search-restore-all>Restore all</button>
+      <ul>${[...ignored].map(([key,[kind,type]]) => `<li>${esc(sections.find(([id]) => id === kind)[1])} · ${esc(type)}
+        <button type="button" data-report-search-restore="${esc(key)}">Restore this type</button></li>`).join('')}</ul>
+    </section>`;
+  }
+
+  function rows(kind) {
+    if (!index.has(kind)) {
+      index.set(kind, options.rows(kind).map(row => {
+        const refs = list(row.refs).filter(ref => ref?.archive && ref?.path);
+        const base = fold([row.title, row.detail, row.scope, row.type].filter(Boolean).join('\u0000'));
+        return { ...row, base, sources: refs.map(ref => ({
+          ref, text: fold([ref.archive, ref.path, ref.excerpt].join('\u0000'))
+        })) };
+      }));
+    }
+    return index.get(kind);
+  }
+
+  function results(kind, rawQuery) {
+    const key = JSON.stringify([kind, rawQuery, scope]);
+    if (resultCache.has(key)) return resultCache.get(key);
+    const queries = (Array.isArray(rawQuery) ? rawQuery : [rawQuery]).map(terms).filter(query => query.length);
+    if (!queries.length && rawQuery !== null) return [];
+    const result = [];
+    for (const row of rows(kind)) {
+      if (ignored.has(ignoreKey(kind,row.type))) continue;
+      const sources = scope ? row.sources.filter(source => source.ref.archive === scope) : row.sources;
+      if (scope && !sources.length && !(row.archive === scope && !row.sources.length)) continue;
+      const matches = text => queries.some(wanted => wanted.every(term => text.includes(term)));
+      const source = sources.find(item => matches(item.text))
+        || sources.find(item => queries.some(wanted => wanted.every(term => row.base.includes(term) || item.text.includes(term))));
+      if (rawQuery === null || source || matches(row.base)) result.push({row, ref:source?.ref || sources[0]?.ref});
+    }
+    if (resultCache.size >= 12) resultCache.clear();
+    resultCache.set(key, result);
+    return result;
+  }
+
+  function renderResults() {
+    const panel = dialog.querySelector('[data-report-search-results]');
+    const matches = results(section, activeQuery());
+    page = Math.min(page, Math.max(0, Math.ceil(matches.length / PAGE_SIZE) - 1));
+    visible = matches.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE);
+    const label = sections.find(([key]) => key === section)[1].toLowerCase();
+    panel.innerHTML = `<p role="status">${activeSymptom < 0 && !query.trim() && !showAll ? 'Enter a search term.' : `${matches.length} matching ${label}${symptoms[activeSymptom] ? ' · '+esc(symptoms[activeSymptom].name) : ''}`}</p>
+      <ol class="report-search-list">${visible.map(({row,ref}, i) => `<li>
+        <strong>${esc(row.title)}</strong>${row.scope ? ` <small>${esc(row.scope)}</small>` : ''}
+        ${row.detail ? `<p>${esc(String(row.detail).slice(0, 400))}</p>` : ''}
+        ${ref ? `<small>${esc(options.coordinate(ref))}</small><br><button type="button" data-report-search-open="${i}">Open source excerpt</button>` : '<small>No retained source reference</small>'}
+        ${row.type && String(row.type).length <= 160 && ignored.size < 200 ? `<button type="button" data-report-search-ignore="${i}" aria-label="Ignore type ${esc(row.type)}">Ignore this type</button>` : ''}
+      </li>`).join('')}</ol>
+      ${page > 0 ? '<button type="button" data-report-search-page="-1">Previous results</button>' : ''}
+      ${(page + 1) * PAGE_SIZE < matches.length ? '<button type="button" data-report-search-page="1">Next results</button>' : ''}`;
+  }
+
+  function render() {
+    const option = (value, label, selected) => `<option value="${esc(value)}"${value === selected ? ' selected' : ''}>${esc(label)}</option>`;
+    dialog.innerHTML = `<div class="report-search-head"><h2 id="report-search-title">Search report records</h2><button type="button" data-report-search-close>Close</button></div>
+      <p>Search words in any order, or use quotes for a phrase. Settings keep their own search.</p>
+      <label>Search <input type="search" data-report-search-query value="${esc(query)}" autocomplete="off"></label>
+      <label>Section <select data-report-search-section>${sections.map(([key,label]) => option(key,label,section)).join('')}</select></label>
+      <label>Source archive <select data-report-search-scope>${option('', 'All archives in report scope', scope)}${archives().map(name => option(name,name,scope)).join('')}</select></label>
+      ${symptomPanel()}${preferences()}<section data-report-search-results></section>`;
+    renderResults();
+  }
+
+  function showSource(index) {
+    const ref = visible[index]?.ref;
+    if (!ref) return;
+    dialog.innerHTML = `<div class="report-search-head"><h2 id="report-search-title">Retained source excerpt</h2><button type="button" data-report-search-back>Back to results</button><button type="button" data-report-search-close>Close</button></div>
+      <p>${esc(options.coordinate(ref))}</p><pre>${esc(ref.excerpt || 'No excerpt retained.')}</pre>${options.browse ? '<button type="button" data-report-search-browse>Browse this source</button>' : ''}`;
+    dialog.querySelector('[data-report-search-back]').focus();
+    dialog.querySelector('[data-report-search-browse]')?.addEventListener('click', () => {
+      browsing = true;
+      dialog.close();
+      options.browse(ref);
+    }, {once:true});
+  }
+
+  function open(button) {
+    if (dialog?.open) return;
+    trigger = button;
+    // The host may have changed device scope since the previous search.
+    index.clear();
+    resultCache.clear();
+    if (!dialog) {
+      dialog = document.createElement('dialog');
+      dialog.className = 'report-search-dialog';
+      dialog.setAttribute('aria-labelledby', 'report-search-title');
+      document.body.append(dialog);
+      dialog.addEventListener('close', () => { clearTimeout(timer); if (!browsing) (trigger?.isConnected ? trigger : options.findTrigger?.())?.focus(); browsing = false; });
+      dialog.addEventListener('input', event => {
+        if (!event.target.matches('[data-report-search-query]')) return;
+        query = event.target.value;
+        activeSymptom = -1;
+        showAll = false;
+        for (const control of dialog.querySelectorAll('[data-report-search-symptom]')) {
+          control.setAttribute('aria-pressed',String(control.dataset.reportSearchSymptom === '-1'));
+        }
+        page = 0;
+        clearTimeout(timer);
+        timer = setTimeout(renderResults, 120);
+      });
+      dialog.addEventListener('change', event => {
+        if (event.target.matches('[data-report-search-section]')) section = event.target.value;
+        else if (event.target.matches('[data-report-search-scope]')) scope = event.target.value;
+        else return;
+        page = 0;
+        if (showCounts) {
+          const control = event.target.hasAttribute('data-report-search-section') ? 'section' : 'scope';
+          render();
+          dialog.querySelector(`[data-report-search-${control}]`).focus();
+        } else renderResults();
+      });
+      dialog.addEventListener('toggle', event => {
+        if (event.target.matches('[data-report-search-symptom-editor]')) editorOpen = event.target.open;
+      }, true);
+      dialog.addEventListener('submit', event => {
+        if (!event.target.matches('[data-report-search-symptom-form]')) return;
+        event.preventDefault();
+        const fields = new FormData(event.target);
+        const name = String(fields.get('name') || '').trim().slice(0,80);
+        const queries = String(fields.get('queries') || '').split(/\r?\n/).map(line => line.trim().slice(0,160))
+          .filter(line => terms(line).length).slice(0,8);
+        if (!name || !queries.length || (editSymptom < 0 && symptoms.length >= 30)) return;
+        if (editSymptom >= 0) symptoms = symptoms.map((item,i) => i === editSymptom ? {name,queries} : item);
+        else symptoms = [...symptoms,{name,queries}];
+        editorOpen = true;
+        editSymptom = -1;
+        saveSymptoms();
+        dialog.querySelector('[data-report-search-symptom-form] input')?.focus();
+      });
+      dialog.addEventListener('click', event => {
+        const button = event.target.closest('button');
+        if (!button) return;
+        if (button.hasAttribute('data-report-search-close')) dialog.close();
+        else if (button.hasAttribute('data-report-search-back')) { render(); dialog.querySelector('[data-report-search-query]').focus(); }
+        else if (button.hasAttribute('data-report-search-open')) { clearTimeout(timer); showSource(Number(button.dataset.reportSearchOpen)); }
+        else if (button.hasAttribute('data-report-search-symptom')) {
+          activeSymptom = Number(button.dataset.reportSearchSymptom);
+          showAll = activeSymptom < 0;
+          if (showAll) query = '';
+          page = 0;
+          render();
+          dialog.querySelector(`[data-report-search-symptom="${activeSymptom}"]`)?.focus();
+        } else if (button.hasAttribute('data-report-search-counts')) {
+          showCounts = !showCounts;
+          render();
+          dialog.querySelector('[data-report-search-counts]')?.focus();
+        } else if (button.hasAttribute('data-report-search-symptom-edit')) {
+          editSymptom = Number(button.dataset.reportSearchSymptomEdit);
+          editorOpen = true;
+          render();
+          dialog.querySelector('[data-report-search-symptom-form] input')?.focus();
+        } else if (button.hasAttribute('data-report-search-symptom-remove')) {
+          const removed = Number(button.dataset.reportSearchSymptomRemove);
+          symptoms = symptoms.filter((_,i) => i !== removed);
+          if (activeSymptom === removed) activeSymptom = -1;
+          else if (activeSymptom > removed) activeSymptom--;
+          editorOpen = true;
+          editSymptom = -1;
+          saveSymptoms();
+          dialog.querySelector('[data-report-search-symptom-editor] summary')?.focus();
+        }
+        else if (button.hasAttribute('data-report-search-ignore')) {
+          const row = visible[Number(button.dataset.reportSearchIgnore)]?.row;
+          if (!row?.type || ignored.size >= 200) return;
+          undo = ignoreKey(section, row.type);
+          ignored.set(undo, [section,String(row.type)]);
+          changeIgnored();
+          dialog.querySelector('[data-report-search-undo]')?.focus();
+        } else if (button.hasAttribute('data-report-search-undo')) {
+          ignored.delete(undo);
+          undo = null;
+          changeIgnored();
+          dialog.querySelector('[data-report-search-query]').focus();
+        } else if (button.hasAttribute('data-report-search-restore-all') || button.hasAttribute('data-report-search-restore')) {
+          if (button.hasAttribute('data-report-search-restore-all')) ignored.clear();
+          else ignored.delete(button.dataset.reportSearchRestore);
+          undo = null;
+          changeIgnored();
+          dialog.querySelector('[data-report-search-query]').focus();
+        }
+        else if (button.hasAttribute('data-report-search-page')) { page += Number(button.dataset.reportSearchPage); renderResults(); }
+      });
+    }
+    if (!archives().includes(scope)) scope = '';
+    render();
+    dialog.showModal();
+    dialog.querySelector('[data-report-search-query]').focus();
+  }
+
+  return {open, ignoredCount: () => ignored.size, isIgnored: (kind,type) => ignored.size > 0 && ignored.has(ignoreKey(kind,type)), destroy() { clearTimeout(timer); dialog?.remove(); }};
+}
+
+/* The report is independent of the parser, so saved HTML works offline. */
 function makeReviewModel(report) {
   const fields = ['inputs','devices','deviceSnapshots','umsEnvironments','umsSnapshots','hardware','configurationExports','hardwareFindings','osFindings','umsFindings','diagnosticTimeline','normalizedEvents','episodes','registrationEpisodes','knownIssueCatalogVersion','coverageManifest','warnings','processing','statistics','incidentContext','boots','rmagentConnections','umsActions','deviceIdentityConflicts','umsIdentityConflicts','diagnosticGraph','knownIssueCandidates','collectionGuide','reproducibility','eventModel','umsEvents'];
   const model = Object.fromEntries(fields.map(key => [key, report[key]]));
@@ -15334,6 +15636,24 @@ function mountLogReview(root, model) {
   dialog.className = 'review-dialog';
   dialog.setAttribute('aria-labelledby','dialog-title');
   document.body.append(dialog);
+  const searchItemType = item => item.id || item.eventType || item.category || item.processName;
+  const reportSearch = typeof createReportSearch === 'function' ? createReportSearch({
+    archives: () => arr(model.inputs).map(input => input.name),
+    rows(kind) {
+      const items = kind === 'finding' ? allFindings : kind === 'timeline'
+        ? arr(model.diagnosticTimeline?.events) : arr(model.normalizedEvents);
+      return items.filter(item => inScope(item) || kind === 'record' && state.scope && item.targetDeviceName === state.scope).map(item => ({
+        title: item.title || item.eventType || item.processName || 'Retained record',
+        type: searchItemType(item),
+        detail: item.message || item.description || item.assessment || item.interpretation,
+        scope: scopeLabel(item), archive: item.archive,
+        refs: arr(item.sourceRefs).length ? item.sourceRefs : item.evidence
+      }));
+    },
+    coordinate: sourceCoordinate,
+    onFilterChange: () => render(),
+    findTrigger: () => root.querySelector('[data-action=report-search]')
+  }) : null;
   function badge(value, style = value) { return `<span class="badge ${Object.hasOwn(rank,style) || style === 'confirmed' ? esc(style) : ''}">${esc(words(value || 'unknown'))}</span>`; }
   const button = (action, label, css = 'link', value = '') => `<button class="${css}" data-action="${action}" data-value="${esc(value)}">${esc(label)}</button>`;
   const option = (value,label,selected) => `<option value="${esc(value)}"${value === selected ? ' selected' : ''}>${esc(label)}</option>`;
@@ -15403,8 +15723,7 @@ function mountLogReview(root, model) {
     const refs = g.items.flatMap(f=>arr(f.evidence)).filter(e=>e?.path);
     const sourceFiles = unique(refs.map(e=>JSON.stringify([e.archive,e.path])));
     const first = refs[0];
-    const sourceLabel = first?.path.split('/').pop().replace(/@.*(?=\.journal$)/,'');
-    const sourcePosition = first ? location(first).replace(/ · byte \d+/,'') : '';
+    const sourceLabel = first ? sourceCoordinate(first) : '';
     const excerpt = String(first?.excerpt || '').replace(/\s+/g,' ').trim();
     const assessment = assessments[0] || '';
     const itemContext=f=>[f.occurrenceCount!=null?`${f.occurrenceCount} recorded occurrences`:null,arr(f.episodeIds).length?`${arr(f.episodeIds).length} correlated episode${arr(f.episodeIds).length===1?'':'s'}`:null,f.firstSeen?'First '+time(f.firstSeen):f.sourceClockLabel,f.lastSeen && f.lastSeen!==f.firstSeen?'Last '+time(f.lastSeen):null,f.recoverySeen?'Recovery '+time(f.recoverySeen):null].filter(Boolean).map(esc).join(' · ');
@@ -15414,7 +15733,7 @@ function mountLogReview(root, model) {
     const shownNext=next.slice(0,compact?2:3);
     const rowAssessment=assessments.length>1?(compact?`<span class="row-assessment">${assessments.length} distinct assessments across this group; see finding details.</span>`:''):assessment?`<span class="row-assessment">${esc(compact && assessment.length>260?assessment.slice(0,260)+'… [assessment shortened]':assessment)}</span>`:'';
     const excerptLimit=compact?180:420;
-    const sourceShortcut=first?`<button class="link source-link" data-action="finding-source" data-value="${g.rowId}" aria-label="Open source excerpt: ${esc(first.path)} · ${esc(sourcePosition)}">Open source excerpt · ${esc(sourceLabel)} · ${esc(sourcePosition)}${sourceFiles.length>1?` · ${sourceFiles.length} files`:''} ↗</button>`:'';
+    const sourceShortcut=first?`<button class="link source-link" data-action="finding-source" data-value="${g.rowId}" aria-label="Open source excerpt: ${esc(sourceLabel)}">Open source excerpt · ${esc(sourceLabel)}${sourceFiles.length>1?` · ${sourceFiles.length} files`:''} ↗</button>`:'';
     return `<article class="finding-card${compact?' finding-card-compact':''}">${sourceShortcut?`<div class="finding-actions">${sourceShortcut}</div>`:''}<button class="finding-row${compact?' finding-row-compact':''}" data-action="finding" data-value="${g.rowId}">${badge(g.severity)}<span class="row-main"><strong>${esc(g.title)}</strong><span class="row-sub">${sub.filter(Boolean).map(esc).join(' · ')}${g.confidence?' · '+esc(unique(g.items.map(f=>f.confidence)).join(' / '))+' confidence':''}</span>${rowAssessment}${affected}${excerpt?`<span class="row-excerpt">${esc(excerpt.length>excerptLimit?excerpt.slice(0,excerptLimit)+'… [excerpt shortened]':excerpt)}</span>`:''}${next.length?`<span class="row-next"><span class="context-label">Next ${next.length===1?'check':'checks'}</span>${shownNext.map(x=>`<span class="next-item">${esc(x)}</span>`).join('')}${next.length>shownNext.length?`<span class="small muted">+ ${next.length-shownNext.length} more in details</span>`:''}</span>`:''}<span class="row-detail-link">Review details ↗</span></span></button></article>`;
   }
   function pagination(length) {
@@ -15450,10 +15769,14 @@ function mountLogReview(root, model) {
   function location(e) {
     const l = e.location || {};
     if (l.kind === 'record' || e.recordOrdinal) return `Record ${l.recordOrdinal || e.recordOrdinal}${Number.isFinite(l.byteOffset ?? e.byteOffset) ? ` · byte ${l.byteOffset ?? e.byteOffset}` : ''}`;
-    if (l.kind === 'json-record') return `JSON record ${l.recordOrdinal}${l.lineStart ? ` · line ${l.lineStart}` : ''}`;
+    if (l.kind === 'json-record') return [l.recordOrdinal ? `JSON record ${l.recordOrdinal}` : 'JSON record',
+      l.lineStart ? `line ${l.lineStart}${l.lineEnd && l.lineEnd!==l.lineStart ? '–'+l.lineEnd : ''}` : null, l.jsonPointer].filter(Boolean).join(' · ');
     if (l.jsonPointer || e.jsonPointer) return l.jsonPointer || e.jsonPointer;
     if (e.line || l.lineStart) return `Line ${e.line || l.lineStart}${l.lineEnd && l.lineEnd !== l.lineStart ? '–'+l.lineEnd : ''}`;
-    return e.ref || 'Position not recorded';
+    return 'Position not recorded';
+  }
+  function sourceCoordinate(ref) {
+    return [ref.archive || 'Archive not recorded', ref.path || 'Member not recorded', location(ref)].join(' · ');
   }
   function evidence(e) {
     if (!e || !e.path) return '';
@@ -15883,7 +16206,7 @@ function mountLogReview(root, model) {
     const e=arr(value).find(x=>x?.path);
     if(!e)return '';
     const excerpt=typeof e.excerpt==='string'?e.excerpt.replace(/\s+/g,' ').trim():'';
-    return `<div class="inline-evidence">${excerpt?`<code>${esc(excerpt.length>260?excerpt.slice(0,260)+'… [shortened]':excerpt)}</code>`:'<span class="muted small">Excerpt not retained</span>'}<span>${e.archive?esc(e.archive)+' · ':''}${esc(e.path.split('/').pop().replace(/@.*(?=\.journal$)/,''))} · ${esc(location(e).replace(/ · byte \d+/,''))}</span></div>`;
+    return `<div class="inline-evidence">${excerpt?`<code>${esc(excerpt.length>260?excerpt.slice(0,260)+'… [shortened]':excerpt)}</code>`:'<span class="muted small">Excerpt not retained</span>'}<span>${esc(sourceCoordinate(e))}</span></div>`;
   }
   function usbDecisionMappingBasis(records) {
     const bases=unique(arr(records).map(item=>item.identityMappingBasis));
@@ -16056,17 +16379,20 @@ function mountLogReview(root, model) {
     return `<section class="panel scenario-preview"><div class="panel-head"><h2>Possible vendor scenarios</h2>${button('guidance','Check prerequisites')}</div><div class="panel-body"><p>Reference matches only, not diagnoses. ${items.filter(c=>c.isRootCause).length?items.filter(c=>c.isRootCause).length+' marked as root cause.':'No candidate is marked as a root cause.'}</p></div>${reportTable(['Scenario / capture','Assessment','Prerequisites',''],candidateRows(items))}</section>`;
   }
   function overview() {
-    const active = groups.filter(priority), rest = groups.length-active.length;
+    const visibleGroups = reportSearch?.ignoredCount() ? groups.filter(item => !reportSearch.isIgnored('finding',searchItemType(item))) : groups;
+    const active = visibleGroups.filter(priority), rest = visibleGroups.length-active.length;
+    const hidden = groups.length - visibleGroups.length;
     const title = active.length ? `${active.length} priority ${active.length === 1 ? 'observation' : 'observations'}` : 'No priority findings';
-    const detail = groups.length ? `${groups.length} observation groups · ${groups.reduce((n,g)=>n+g.items.length,0)} findings. All groups are shown below; repeated observations share one entry.` : 'No rule findings in this scope. Review log coverage for gaps.';
+    const detail = visibleGroups.length ? `${visibleGroups.length} observation groups · ${visibleGroups.reduce((n,g)=>n+g.items.length,0)} findings. Visible groups are shown below; repeated observations share one entry.` : 'No visible rule findings in this scope. Review log coverage for gaps.';
+    const filterNote = hidden ? `<p>${hidden} finding group${hidden === 1 ? '' : 's'} hidden by type. Use Search report to restore them.</p>` : '';
     const selectedDevices = devices.filter(d=>!state.scope || d.name === state.scope);
     const urgentUsb=selectedDevices.filter(usbNeedsAttention),routineUsb=selectedDevices.filter(d=>!usbNeedsAttention(d));
     const usbOverview=[...urgentUsb,...routineUsb].map(usbPreview).join(''),historyOverview=selectedDevices.map(historyPreview).join('');
-    const primaryGroups=active.length?active:groups,otherGroups=groups.filter(g=>!priority(g));
+    const primaryGroups=active.length?active:visibleGroups,otherGroups=visibleGroups.filter(g=>!priority(g));
     const primaryItems=primaryGroups.reduce((n,g)=>n+g.items.length,0),otherItems=otherGroups.reduce((n,g)=>n+g.items.length,0);
     const primaryCompact=primaryGroups.length>8 || primaryItems>24,otherCompact=rest>8 || otherItems>24;
-    const summary=`<section class="lead"><span class="eyebrow">Review summary</span><h2>${title}</h2><p>${detail}</p><div class="state-counts">${unique(groups.map(g=>g.state)).map(s=>`<span>${esc(words(s))} <b>${groups.filter(g=>g.state===s).length}</b></span>`).join('')}</div>${selectedDevices.map(d=>{const count=usbGroups(captureForDevice(d)).filter(g=>String(g.action).toLowerCase()==='deny').reduce((n,g)=>n+g.records.length,0);return count?button('device-usb',`${count} USB deny records${selectedDevices.length>1?' · '+d.name:''}`,'link',d.name):'';}).join('')}</section>`;
-    const findingPanel=`<section class="panel" id="overview-findings"><div class="panel-head"><h2>${active.length ? 'Review first' : 'Observations'}</h2>${button('all-findings','Search & filter findings')}</div>${(active.length ? active : groups).map(g=>row(g,primaryCompact)).join('') || empty('No findings in this scope')}</section>`;
+    const summary=`<section class="lead"><span class="eyebrow">Review summary</span><h2>${title}</h2><p>${detail}</p>${filterNote}<div class="state-counts">${unique(visibleGroups.map(g=>g.state)).map(s=>`<span>${esc(words(s))} <b>${visibleGroups.filter(g=>g.state===s).length}</b></span>`).join('')}</div>${selectedDevices.map(d=>{const count=usbGroups(captureForDevice(d)).filter(g=>String(g.action).toLowerCase()==='deny').reduce((n,g)=>n+g.records.length,0);return count?button('device-usb',`${count} USB deny records${selectedDevices.length>1?' · '+d.name:''}`,'link',d.name):'';}).join('')}</section>`;
+    const findingPanel=`<section class="panel" id="overview-findings"><div class="panel-head"><h2>${active.length ? 'Review first' : 'Observations'}</h2>${button('all-findings','Search & filter findings')}</div>${primaryGroups.map(g=>row(g,primaryCompact)).join('') || empty('No findings in this scope')}</section>`;
     const otherFindings=active.length && rest?`<section class="panel secondary-findings" id="overview-other"><div class="panel-head"><h2>Other observations</h2>${button('other-findings',`${rest} groups`)}</div>${otherGroups.map(g=>row(g,otherCompact)).join('')}</section>`:'';
     const deviceSnapshots=selectedDevices.map(deviceAtAGlance).join(''),deviceSection=deviceSnapshots?`<div class="overview-anchor" id="overview-devices">${deviceSnapshots}</div>`:'';
     const usbSection=usbOverview?`<div class="overview-anchor" id="overview-usb">${usbOverview}</div>`:'',historySection=historyOverview?`<div class="overview-anchor" id="overview-history">${historyOverview}</div>`:'';
@@ -16079,7 +16405,7 @@ function mountLogReview(root, model) {
     return `<div class="overview-grid"><div>${summary}${jumpNavigation}${deviceSection}${usbSection}${historySection}${findingPanel}${otherFindings}${supportingEvidence}</div><aside class="overview-side">${analysisSummary()}${capturedState}</aside></div>`;
   }
   function findingsView() {
-    let values = groups.filter(g => (state.filter === 'all' || state.filter === 'priority' && priority(g) || state.filter === 'other' && !priority(g) || state.filter === 'historical' && /historical|recovered|resolved/.test(g.state)) && (!state.domain || g.scope === state.domain) && matchesNormalizedSearchText(findingSearchText(g)));
+    let values = groups.filter(g => !reportSearch?.isIgnored('finding',searchItemType(g)) && (state.filter === 'all' || state.filter === 'priority' && priority(g) || state.filter === 'other' && !priority(g) || state.filter === 'historical' && /historical|recovered|resolved/.test(g.state)) && (!state.domain || g.scope === state.domain) && matchesNormalizedSearchText(findingSearchText(g)));
     const shown = pageItems(values);
     return `<div class="toolbar">${search('Search findings, resources or source text')}<select id="finding-filter" aria-label="Finding category">${[['priority','Priority'],['all','All findings'],['other','Other observations'],['historical','Historical / recovered']].map(([v,l])=>option(v,l,state.filter)).join('')}</select><select id="domain-filter" aria-label="Finding source">${option('','All sources',state.domain)}${unique(groups.map(g=>g.scope)).map(v=>option(v,words(v),state.domain)).join('')}</select></div><p class="results-meta" role="status">${values.length} groups · ${values.reduce((n,g)=>n+g.items.length,0)} findings</p><div class="panel">${shown.map(row).join('') || empty('No matching findings',state.filter === 'priority' ? 'Choose All findings to include lower-priority and historical observations.' : 'Try another filter or search term.')}</div>${pagination(values.length)}`;
   }
@@ -17016,14 +17342,14 @@ function mountLogReview(root, model) {
   }
   function timelineView() {
     currentEvents=[];
-    for(const event of arr(model.diagnosticTimeline?.events))if(inScope(event) && matchesNormalizedSearchText(timelineSearchText(event)))currentEvents.push(event);
+    for(const event of arr(model.diagnosticTimeline?.events))if(inScope(event) && !reportSearch?.isIgnored('timeline',searchItemType(event)) && matchesNormalizedSearchText(timelineSearchText(event)))currentEvents.push(event);
     const shown=pageItems(currentEvents);
-    return `<div class="toolbar">${search('Search events')}</div><p class="results-meta" role="status">${currentEvents.length} retained events${model.diagnosticTimeline?.truncated ? ' · timeline capped by the parser' : ''}. Times retain their source offset; events without a comparable time are not placed on a common clock.</p><div class="panel table-scroll"><table class="timeline-table"><thead><tr><th>Recorded time</th><th>Event & recorded detail</th><th>Scope / state</th></tr></thead><tbody>${shown.map((e,i)=>`<tr><td>${esc(e.timeKnown ? time(e.timestamp) : e.sourceClockLabel || e.uptime || 'Time not established')}</td><td>${button('event',e.title || e.eventType,'link',state.page*PAGE+i)}${e.description?`<p class="event-description">${esc(e.description)}</p>`:''}<span class="muted small">${esc([words(e.category),e.process].filter(Boolean).join(' · '))}</span>${arr(e.sourceRefs).length?`<span class="source-path setting-context">${esc(arr(e.sourceRefs)[0].path?.split('/').pop())} · ${esc(location(arr(e.sourceRefs)[0]))}</span>`:''}</td><td>${esc(e.device || scopeLabel(e))}<br>${badge(e.state || 'observed')}</td></tr>`).join('')}</tbody></table>${!shown.length ? empty('No matching events') : ''}</div>${pagination(currentEvents.length)}`;
+    return `<div class="toolbar">${search('Search events')}</div><p class="results-meta" role="status">${currentEvents.length} retained events${model.diagnosticTimeline?.truncated ? ' · timeline capped by the parser' : ''}. Times retain their source offset; events without a comparable time are not placed on a common clock.</p><div class="panel table-scroll"><table class="timeline-table"><thead><tr><th>Recorded time</th><th>Event & recorded detail</th><th>Scope / state</th></tr></thead><tbody>${shown.map((e,i)=>`<tr><td>${esc(e.timeKnown ? time(e.timestamp) : e.sourceClockLabel || e.uptime || 'Time not established')}</td><td>${button('event',e.title || e.eventType,'link',state.page*PAGE+i)}${e.description?`<p class="event-description">${esc(e.description)}</p>`:''}<span class="muted small">${esc([words(e.category),e.process].filter(Boolean).join(' · '))}</span>${arr(e.sourceRefs).length?`<span class="source-path setting-context">${esc(sourceCoordinate(arr(e.sourceRefs)[0]))}</span>`:''}</td><td>${esc(e.device || scopeLabel(e))}<br>${badge(e.state || 'observed')}</td></tr>`).join('')}</tbody></table>${!shown.length ? empty('No matching events') : ''}</div>${pagination(currentEvents.length)}`;
   }
   function normalizedEventsView() {
     const all=arr(model.normalizedEvents),events=all.filter(e=>{
       const scoped=!state.scope ? true : state.scope==='@ums' ? isUmsEvidence(e) : e.device===state.scope || e.targetDeviceName===state.scope;
-      return scoped && matchesNormalizedSearchText(normalizedEventSearchText(e));
+      return scoped && !reportSearch?.isIgnored('record',searchItemType(e)) && matchesNormalizedSearchText(normalizedEventSearchText(e));
     });
     const shown=pageItems(events),eventModel=model.eventModel || {};
     const omitted=Number(model.processing?.normalizedEventsOmitted || 0);
@@ -17163,7 +17489,7 @@ function mountLogReview(root, model) {
       : null;
     const compareLabel=comparisonDevice?.name===currentComparisonDevice?.name?'Compare captures':`Compare ${comparisonDevice?.name || 'captures'}`;
     const distinctDeviceCandidates=devices.filter(device=>(deviceSnapshotsByName.get(device.name)?.snapshots||[]).some(snapshot=>snapshot.snapshotId));
-    root.innerHTML=`<div class="report-heading"><div><h1>${viewNames[state.view]}</h1><p>${esc(subtitle)}</p></div><div class="report-heading-actions">${comparisonDevice?button('device-compare',compareLabel,'action',comparisonDevice.name):''}${distinctDeviceCandidates.length>1?button('devices-compare','Compare devices','action') : ''}<button class="finder-open" data-action="open-evidence-finder" aria-keyshortcuts="Control+K Meta+K"><span>Find evidence</span><kbd>Ctrl/Cmd+K</kbd></button>${scopeFilterVisible ? `<select id="scope-filter" aria-label="Report scope">${option('',allScopesLabel,state.scope)}${devices.map(d=>option(d.name,d.name,state.scope)).join('')}${hasUmsContent?option('@ums',umsScopeLabel,state.scope):''}</select>` : ''}</div></div><nav class="nav" aria-label="Report views">${Object.entries(viewNames).map(([v,l])=>`<button data-action="view" data-value="${v}"${state.view === v ? ' aria-current="page"' : ''}>${l}</button>`).join('')}</nav>${partial || warnings ? `<div class="notice"><span>${partial ? `${partial} collection${partial===1?'':'s'} need coverage review` : 'Processing notes'}${warnings ? ' · '+warnings+' note'+(warnings===1?'':'s') : ''}</span>${button('coverage','Review coverage','')}</div>` : ''}<section id="view-content" aria-label="${viewNames[state.view]}">${state.view==='overview'?overview():state.view==='findings'?findingsView():state.view==='configuration'?configurationView():state.view==='history'?updateHistoryView():evidenceView()}</section><footer class="review-footer"><span>IGEL parser ${esc(model.parser?.version || '')}${model.parser?.generatedAt?' · Generated '+esc(time(model.parser.generatedAt)):''}</span><span>This report uses captured logs, not live device health.</span></footer>`;
+    root.innerHTML=`<div class="report-heading"><div><h1>${viewNames[state.view]}</h1><p>${esc(subtitle)}</p></div><div class="report-heading-actions">${reportSearch?button('report-search',reportSearch.ignoredCount() ? `Search report · ${reportSearch.ignoredCount()} ignored types` : 'Search report','action'):''}${comparisonDevice?button('device-compare',compareLabel,'action',comparisonDevice.name):''}${distinctDeviceCandidates.length>1?button('devices-compare','Compare devices','action') : ''}<button class="finder-open" data-action="open-evidence-finder" aria-keyshortcuts="Control+K Meta+K"><span>Find evidence</span><kbd>Ctrl/Cmd+K</kbd></button>${scopeFilterVisible ? `<select id="scope-filter" aria-label="Report scope">${option('',allScopesLabel,state.scope)}${devices.map(d=>option(d.name,d.name,state.scope)).join('')}${hasUmsContent?option('@ums',umsScopeLabel,state.scope):''}</select>` : ''}</div></div><nav class="nav" aria-label="Report views">${Object.entries(viewNames).map(([v,l])=>`<button data-action="view" data-value="${v}"${state.view === v ? ' aria-current="page"' : ''}>${l}</button>`).join('')}</nav>${partial || warnings ? `<div class="notice"><span>${partial ? `${partial} collection${partial===1?'':'s'} need coverage review` : 'Processing notes'}${warnings ? ' · '+warnings+' note'+(warnings===1?'':'s') : ''}</span>${button('coverage','Review coverage','')}</div>` : ''}<section id="view-content" aria-label="${viewNames[state.view]}">${state.view==='overview'?overview():state.view==='findings'?findingsView():state.view==='configuration'?configurationView():state.view==='history'?updateHistoryView():evidenceView()}</section><footer class="review-footer"><span>IGEL parser ${esc(model.parser?.version || '')}${model.parser?.generatedAt?' · Generated '+esc(time(model.parser.generatedAt)):''}</span><span>This report uses captured logs, not live device health.</span></footer>`;
     updateScrollableTableAccess();
   }
   window.addEventListener('resize', updateScrollableTableAccess, { passive: true });
@@ -17184,6 +17510,7 @@ function mountLogReview(root, model) {
       if(!copied){const field=document.createElement('textarea');field.value=payload;field.setAttribute('readonly','');field.style.position='fixed';field.style.opacity='0';document.body.append(field);field.focus({preventScroll:true});field.select();try{copied=document.execCommand('copy');}catch{}field.remove();el.focus({preventScroll:true});}
       el.textContent=copied?'Copied key + layer':'Copy unavailable';setTimeout(()=>{if(el.isConnected)el.textContent='Copy key + layer';},2200);return;
     }
+    if(action==='report-search'){reportSearch?.open(el);return;}
     if(action==='finding'){findingDialog(groups[Number(value)]);return;}
     if(action==='finding-source'){const g=groups[Number(value)];if(g){const entries=collectEvidence(g.items);presentEvidence('Source excerpts · '+g.title,`<p class="small muted">Evidence retained for this finding, grouped by source file and exact location.</p>${evidenceList(entries)}`,`${badge(g.severity)} ${badge(g.state)}`);}return;}
     if(action==='setting'){settingDialog(settings[Number(value)]);return;}
@@ -17346,13 +17673,13 @@ function mountLogReview(root, model) {
   document.addEventListener('keydown',handleFinderShortcut);
   defaultSettingMode();
   render();
-  return {destroy(){clearTimeout(searchTimer);clearTimeout(finderInputTimer);window.removeEventListener('resize',updateScrollableTableAccess);document.removeEventListener('keydown',handleFinderShortcut);dialog.removeEventListener('input',updateFinderInput);dialog.removeEventListener('keydown',openFirstFinderResult);dialog.remove();root.replaceChildren();root.removeEventListener('click',act);}, model};
+  return {destroy(){reportSearch?.destroy();clearTimeout(searchTimer);clearTimeout(finderInputTimer);window.removeEventListener('resize',updateScrollableTableAccess);document.removeEventListener('keydown',handleFinderShortcut);dialog.removeEventListener('input',updateFinderInput);dialog.removeEventListener('keydown',openFirstFinderResult);dialog.remove();root.replaceChildren();root.removeEventListener('click',act);}, model};
 }
 
 function buildCleanReport(model) {
   const data = JSON.stringify(model).replace(/</g,'\\u003c').replace(/\u2028/g,'\\u2028').replace(/\u2029/g,'\\u2029');
   const css = document.getElementById('review-style').textContent;
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>IGEL Log Report</title><style>${css}</style></head><body><a class="skip-link" href="#main-content">Skip to main content</a><header class="app-header"><div class="brand"><span class="brand-mark">IGEL</span><span>Log review</span></div><div class="header-actions"><span class="local-label">Saved report</span><button id="print">Print current view</button></div></header><main id="main-content" tabindex="-1"><div id="report"></div></main><script type="application/json" id="report-data">${data}</scr`+`ipt><script>(${mountLogReview.toString()})(document.getElementById('report'),JSON.parse(document.getElementById('report-data').textContent));document.getElementById('print').addEventListener('click',()=>window.print());</scr`+`ipt></body></html>`;
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'"><title>IGEL Log Report</title><style>${css}</style></head><body><a class="skip-link" href="#main-content">Skip to main content</a><header class="app-header"><div class="brand"><span class="brand-mark">IGEL</span><span>Log review</span></div><div class="header-actions"><span class="local-label">Saved report</span><button id="print">Print current view</button></div></header><main id="main-content" tabindex="-1"><div id="report"></div></main><script type="application/json" id="report-data">${data}</scr`+`ipt><script>${typeof createReportSearch === 'function' ? createReportSearch.toString() : ''};(${mountLogReview.toString()})(document.getElementById('report'),JSON.parse(document.getElementById('report-data').textContent));document.getElementById('print').addEventListener('click',()=>window.print());</scr`+`ipt></body></html>`;
 }
 </script>
   <script>(function (global) {
