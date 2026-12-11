@@ -1,5 +1,12 @@
 # IGEL Log Parser changelog
 
+## [1.0.5](https://github.com/rasmusoli/IGEL-Fun-Stuff/releases/tag/igel-log-parser-v1.0.5) (2026-12-11)
+
+- Search optional RM Agent logs without losing ordinary search records. Search shows how many optional records were left out.
+- Open the exact source file and line. The parser skips optional logs with ambiguous device paths to avoid assigning evidence to the wrong device.
+
+Events and findings matched 1.0.4 on one OS 12.11.0 archive and one OS 12.10.1 archive. Optional debug logs were tested with synthetic data. Live UMS was not tested.
+
 ## [1.0.4](https://github.com/rasmusoli/IGEL-Fun-Stuff/releases/tag/igel-log-parser-v1.0.4) (2026-12-02)
 
 ### New in this version

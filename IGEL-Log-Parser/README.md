@@ -4,13 +4,9 @@
 
 For UMS deployment, use the [UMS ZIP](https://github.com/rasmusoli/IGEL-Fun-Stuff/releases/latest/download/IGEL_Log_Parser_UMS.zip). Analysis runs locally in your browser; selected files are not uploaded.
 
-## New in this version
+## New in 1.0.5
 
-- **Report search** finds findings, timeline entries and retained records across the report. Narrow by device or archive, and use quoted phrases or unordered terms.
-- **Exact evidence links** show the archive, nested file path and recorded line or record position.
-- **Ignore noisy types** with undo and restore. Full JSON and CSV keep their report data.
-- **Editable symptom filters** show counts for the current search scope. Preferences stay in the browser.
-
-Thanks to BB (TeamBarryBrowne) for contributing these features.
+- Search optional RM Agent logs without losing ordinary search records. Search shows how many optional records were left out.
+- Open the exact source file and line. The parser skips optional logs with ambiguous device paths to avoid assigning evidence to the wrong device.
 
 [Changelog](CHANGELOG.md)
