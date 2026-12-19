@@ -1,5 +1,15 @@
 # IGEL Log Parser changelog
 
+## [1.0.6](https://github.com/rasmusoli/IGEL-Fun-Stuff/releases/tag/igel-log-parser-v1.0.6) (2026-12-19)
+
+### New in this version
+
+- Standalone Replay adds Network, App install, Display, and Touchscreen views for one capture or two captures from the same device.
+- Recorded source timestamps retain fractional seconds and offsets. Snapshot times remain separate from logged events; absent times stay unknown. A/B display order does not imply chronology, and past exchanges do not prove current UMS reachability.
+- Evidence links open the retained source for the selected capture. The version-matched UMS package keeps its existing interface.
+
+Offline Chrome smoke checks used synthetic support archives. Automated tests passed: 1,061 Node tests and 6 Python tests. Real support archives and live UMS deployment were not tested.
+
 ## [1.0.5](https://github.com/rasmusoli/IGEL-Fun-Stuff/releases/tag/igel-log-parser-v1.0.5) (2026-12-11)
 
 - Search optional RM Agent logs without losing ordinary search records. Search shows how many optional records were left out.
